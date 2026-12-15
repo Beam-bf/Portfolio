@@ -1,14 +1,4 @@
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-link.addEventListener('click', e => {
-e.preventDefault();
-
-```
-    document.querySelector(
-        link.getAttribute('href')
-    ).scrollIntoView({
-        behavior: 'smooth'
-    });
-});
-```
-
-});
+// Keep native anchor navigation and respect reduced motion preferences.
+if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+  document.documentElement.style.scrollBehavior = "smooth";
+}

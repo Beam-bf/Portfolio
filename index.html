@@ -1,134 +1,39 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beamlak | Portfolio</title>
-
-```
-<link rel="stylesheet" href="style.css">
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-```
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beamlak Fiseha, Computer Engineering student in Dubai. Explore web applications, applied AI and robotics projects.">
+  <title>Beamlak Fiseha · Software &amp; AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-
 <body>
-
-<nav>
-    <h2>Beamlak</h2>
-
-```
-<ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-</ul>
-```
-
-</nav>
-
-<header>
-    <div class="hero-text">
-        <h1>Hi, I'm Beamlak</h1>
-        <h3>Computer Engineering Student</h3>
-        <p>
-            Web Development • Artificial Intelligence • Software Engineering
-        </p>
-
-```
-    <a href="#projects" class="btn">View Projects</a>
-</div>
-
-<img src="images/profile.jpg" alt="Profile">
-```
-
-</header>
-
-<section id="about">
-    <h2>About Me</h2>
-
-```
-<p>
-    I am a Computer Engineering student passionate about web development,
-    software engineering, machine learning, and artificial intelligence.
-    I enjoy building applications that solve real-world problems and
-    continuously expanding my technical skills.
-</p>
-```
-
-</section>
-
-<section id="skills">
-    <h2>Skills</h2>
-
-```
-<div class="skills-grid">
-    <div>HTML</div>
-    <div>CSS</div>
-    <div>JavaScript</div>
-    <div>Python</div>
-    <div>MATLAB</div>
-    <div>Git</div>
-    <div>GitHub</div>
-    <div>Machine Learning</div>
-</div>
-```
-
-</section>
-
-<section id="projects">
-    <h2>Projects</h2>
-
-```
-<div class="project-grid">
-
-    <div class="card">
-        <h3>Budget Planner</h3>
-        <p>Tracks income, expenses, and savings goals.</p>
-    </div>
-
-    <div class="card">
-        <h3>Password Manager</h3>
-        <p>Securely stores and manages passwords.</p>
-    </div>
-
-    <div class="card">
-        <h3>Water Quality Prediction</h3>
-        <p>Machine learning model for classifying water safety.</p>
-    </div>
-
-    <div class="card">
-        <h3>Exercise Intensity Recommendation</h3>
-        <p>Fuzzy logic system using age and heart rate.</p>
-    </div>
-
-</div>
-```
-
-</section>
-
-<section id="contact">
-    <h2>Contact</h2>
-
-```
-<p>Email: your-email@example.com</p>
-
-<a href="https://github.com/yourusername" target="_blank">
-    <i class="fab fa-github"></i> GitHub
-</a>
-```
-
-</section>
-
-<footer>
-    <p>© 2026 Beamlak Portfolio</p>
-</footer>
-
-<script src="script.js"></script>
-
+  <nav aria-label="Main"><a class="mark" href="#about">BF<span>.</span></a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <main>
+    <header id="about">
+      <div>
+        <p class="label">Dubai, UAE &nbsp; / &nbsp; University of Dubai</p>
+        <h1>Beamlak<br>Fiseha<span>.</span></h1>
+        <p>I’m a final-year Computer Engineering student with frontend internship experience. I build interfaces in React and TypeScript and work with Python and FastAPI on the backend.</p>
+        <a class="cta" href="#projects">Explore projects ↓</a>
+      </div>
+      <img src="images/profile.jpg" alt="Beamlak Fiseha">
+    </header>
+    <aside>
+      <div><strong>2nd place</strong><br>FTA Agentic Tax Hackathon</div>
+      <p>Our team built a VAT refund assistant. I worked on the Next.js dashboards and the copilot panel, keeping guidance alongside the refund workflow.</p>
+    </aside>
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <div class="grid">
+        <article><small>01 / Applied AI</small><h3>ClinIQ</h3><p>Compare specialist capacity across six fictional clinics. Explore how policy search and a human review step support planning decisions.</p><a href="https://cliniq-sage.vercel.app/">Try the demo ↗</a><a href="https://github.com/Beam-bf/cliniq">Source</a></article>
+        <article><small>02 / Sports analytics</small><h3>TactiQ</h3><p>Explore football passes on an interactive pitch. Compare a logistic regression model with a baseline across 13 held-out matches.</p><a href="https://tact-iq-omega.vercel.app/">Try the demo ↗</a><a href="https://github.com/Beam-bf/TactIQ">Source</a></article>
+        <article><small>03 / Robotics</small><h3>HazardScout</h3><p>For our inspection robot capstone, I evaluated mapping and path planning in simulation. One A* route went from 133 grid positions to four waypoints, shortening it from 6.60 m to 6.04 m.</p><a href="https://github.com/Beam-bf/GradProject/tree/beamlak-navigation-v2">Navigation branch ↗</a></article>
+        <article><small>04 / Simulation</small><h3>CondenseAI</h3><p>Explore how much water air conditioners could recover. A FastAPI simulation and React dashboard compare tank sizes and operating costs using synthetic inputs.</p><a href="https://github.com/Beam-bf/CondenseAI">Source and setup ↗</a></article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact"><h2>Get in touch</h2><p>I’m looking for software engineering and applied AI internships.</p><a href="https://www.linkedin.com/in/beamlak-fiseha">LinkedIn ↗</a><a href="https://github.com/Beam-bf">GitHub ↗</a></footer>
 </body>
 </html>
