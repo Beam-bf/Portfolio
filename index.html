@@ -2,38 +2,121 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Beamlak Fiseha, Computer Engineering student in Dubai. Explore web applications, applied AI and robotics projects.">
-  <title>Beamlak Fiseha · Software &amp; AI</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Beamlak Fiseha | Software Engineer in Dubai</title>
+  <meta name="description" content="Beamlak Fiseha’s engineering portfolio. Explore full-stack applications, applied AI and robot navigation through demos, source code and test results.">
+  <meta name="theme-color" content="#fafaff">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script defer src="script.js"></script>
 </head>
 <body>
-  <nav aria-label="Main"><a class="mark" href="#about">BF<span>.</span></a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  <main>
-    <header id="about">
-      <div>
-        <p class="label">Dubai, UAE &nbsp; / &nbsp; University of Dubai</p>
-        <h1>Beamlak<br>Fiseha<span>.</span></h1>
-        <p>I’m a final-year Computer Engineering student with frontend internship experience. I build interfaces in React and TypeScript and work with Python and FastAPI on the backend.</p>
-        <a class="cta" href="#projects">Explore projects ↓</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.16c-3.21.69-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.7 5.39-5.27 5.68.42.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.4 8.4v10.2h3.1V9.4ZM6 4.2a1.82 1.82 0 1 0 0 3.64 1.82 1.82 0 1 0 0-3.64Zm3.7 5.2v10.2h3.1v-5.1c0-1.34.25-2.56 1.91-2.56 1.62 0 1.65 1.49 1.65 2.64v5.02h3.15v-5.68c0-2.78-.59-4.78-3.79-4.78a3.32 3.32 0 0 0-3.02 1.64V9.4Z"/></symbol>
+  <symbol id="email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="spark" viewBox="0 0 40 40"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke-width="5.5" stroke-linecap="butt"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="#main" aria-label="Beamlak Fiseha home">BF<span>.</span></a>
+  <nav aria-label="Primary">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="pill dark" href="#contact">Get in touch <svg aria-hidden="true"><use href="#email"/></svg></a>
+</header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="intro">
+      <p class="role"><svg aria-hidden="true"><use href="#spark"/></svg>Software Engineer</p>
+      <h1 id="name">Beamlak<br><em>Fiseha.</em></h1>
+      <p class="lead">I build full-stack web apps and AI tools with React, TypeScript and Python. I’m a final-year Computer Engineering student at the University of Dubai.</p>
+      <div class="actions">
+        <a class="pill primary" href="#projects">View projects</a>
+        <a class="social" href="https://github.com/Beam-bf" aria-label="GitHub profile"><svg aria-hidden="true"><use href="#github"/></svg></a>
+        <a class="social" href="https://www.linkedin.com/in/beamlak-fiseha" aria-label="LinkedIn profile"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
       </div>
-      <img src="images/profile.jpg" alt="Beamlak Fiseha">
-    </header>
-    <aside>
-      <div><strong>2nd place</strong><br>FTA Agentic Tax Hackathon</div>
-      <p>Our team built a VAT refund assistant. I worked on the Next.js dashboards and the copilot panel, keeping guidance alongside the refund workflow.</p>
-    </aside>
-    <section id="projects">
-      <h2>Selected projects</h2>
-      <div class="grid">
-        <article><small>01 / Applied AI</small><h3>ClinIQ</h3><p>Compare specialist capacity across six fictional clinics. Explore how policy search and a human review step support planning decisions.</p><a href="https://cliniq-sage.vercel.app/">Try the demo ↗</a><a href="https://github.com/Beam-bf/cliniq">Source</a></article>
-        <article><small>02 / Sports analytics</small><h3>TactiQ</h3><p>Explore football passes on an interactive pitch. Compare a logistic regression model with a baseline across 13 held-out matches.</p><a href="https://tact-iq-omega.vercel.app/">Try the demo ↗</a><a href="https://github.com/Beam-bf/TactIQ">Source</a></article>
-        <article><small>03 / Robotics</small><h3>HazardScout</h3><p>For our inspection robot capstone, I evaluated mapping and path planning in simulation. One A* route went from 133 grid positions to four waypoints, shortening it from 6.60 m to 6.04 m.</p><a href="https://github.com/Beam-bf/GradProject/tree/beamlak-navigation-v2">Navigation branch ↗</a></article>
-        <article><small>04 / Simulation</small><h3>CondenseAI</h3><p>Explore how much water air conditioners could recover. A FastAPI simulation and React dashboard compare tank sizes and operating costs using synthetic inputs.</p><a href="https://github.com/Beam-bf/CondenseAI">Source and setup ↗</a></article>
-      </div>
-    </section>
-  </main>
-  <footer id="contact"><h2>Get in touch</h2><p>I’m looking for software engineering and applied AI internships.</p><a href="https://www.linkedin.com/in/beamlak-fiseha">LinkedIn ↗</a><a href="https://github.com/Beam-bf">GitHub ↗</a></footer>
+    </div>
+    <div class="portrait">
+      <img src="images/profile.jpg" alt="Beamlak Fiseha" width="1280" height="720" fetchpriority="high">
+      <svg class="stars" aria-hidden="true" viewBox="0 0 118 108"><path d="M44 19C48 52 51 57 83 62 51 66 48 72 44 105 39 72 36 66 5 62 36 57 39 52 44 19Z"/><path d="M93 0C96 17 98 20 114 23 98 26 96 28 93 46 90 28 88 26 72 23 88 20 90 17 93 0Z"/></svg>
+      <div class="place"><svg aria-hidden="true"><use href="#pin"/></svg>Dubai, UAE</div>
+      <svg class="rays" viewBox="0 0 75 67" aria-hidden="true"><path d="M7 36Q12 15 16 5M25 44 56 16M37 61 70 55"/></svg>
+    </div>
+  </section>
+  <section aria-label="Recognition" class="honors wrap">
+    <div>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 5h20v7c0 9-4 14-10 14s-10-5-10-14ZM10 8H4c0 8 3 11 8 11M30 8h6c0 8-3 11-8 11M20 26v6m-8 4h16m-12-3h8"/><path fill="currentColor" stroke="none" d="m20 9 1.6 3.5 3.9.4-2.9 2.6.8 3.8-3.4-2-3.4 2 .8-3.8-2.9-2.6 3.9-.4Z"/></svg>
+      <p><strong>2nd place</strong>FTA Agentic Tax Hackathon</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="15" r="11.5"/><path d="m12 24-4 12 7-3 3 4 2-10 3 10 3-4 6 3-4-12M15 15l3 3 6-6"/></svg>
+      <p><strong>2× Dean’s Award</strong>University of Dubai</p>
+    </div>
+  </section>
+  <section id="projects" class="block wrap">
+    <h2>Selected <em>projects</em></h2>
+    <div class="projects">
+      <article>
+        <a class="preview clinic" href="https://cliniq-sage.vercel.app/" aria-label="Open ClinIQ demo"><img src="images/cliniq.jpg" alt="ClinIQ dashboard comparing waiting times across clinics" width="1360" height="865" loading="lazy"></a>
+        <p class="tech">React · TypeScript · PostgreSQL · pgvector</p>
+        <h3>ClinIQ</h3>
+        <p>Where would extra specialist hours help most? ClinIQ compares wait times across six fictional Dubai clinics. Planners can check policy guidance and record why they accepted or rejected a change.</p>
+        <div class="links"><a href="https://cliniq-sage.vercel.app/">Live demo</a><a href="https://github.com/Beam-bf/cliniq">Source code</a></div>
+      </article>
+      <article>
+        <a class="preview football" href="https://tact-iq-omega.vercel.app/" aria-label="Open TactiQ demo"><img src="images/tactiq.jpg" alt="TactiQ match explorer and pass analysis" width="1360" height="865" loading="lazy"></a>
+        <p class="tech">React · TypeScript · Python</p>
+        <h3>TactiQ</h3>
+        <p>Explore 3,005 passes from three World Cup matches. Filter by player to see which passes gained ground, then compare a logistic regression model with a baseline on 13 separate matches.</p>
+        <div class="links"><a href="https://tact-iq-omega.vercel.app/">Live demo</a><a href="https://github.com/Beam-bf/TactIQ">Source code</a></div>
+      </article>
+      <article>
+        <a class="preview water" href="https://github.com/Beam-bf/CondenseAI" aria-label="View CondenseAI on GitHub"><img width="1360" height="865" loading="lazy" src="images/condense.jpg" alt="CondenseAI simulation controls and decision summary"></a>
+        <p class="tech">React · FastAPI · Python</p>
+        <h3>CondenseAI</h3>
+        <p>How much water could an air conditioner recover for irrigation? A React dashboard sends tank size and demand settings to a Python simulation so users can compare costs and water recovery using synthetic data.</p>
+        <div class="links"><a href="https://github.com/Beam-bf/CondenseAI">Source code and setup</a></div>
+      </article>
+      <article>
+        <a class="preview robot" href="images/slam.png" aria-label="Open full-size HazardScout mapping results"><img width="4376" height="1534" loading="lazy" src="images/slam.png" alt="Reference room, occupancy map and boundary comparison using a ten-centimetre tolerance"></a>
+        <p class="tech">Robotics · LiDAR · SLAM · A* search</p>
+        <h3>HazardScout</h3>
+        <p>For our indoor inspection robot, I evaluated mapping and navigation in simulation. I simplified one route from 133 grid positions to four waypoints, shortening the trip from 6.60 m to 6.04 m.</p>
+        <div class="links"><a href="images/slam.png">Mapping results</a><a href="https://github.com/Beam-bf/GradProject/tree/beamlak-navigation-v2">Navigation code</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="feature">
+    <div class="wrap split">
+      <div><p class="tech">FTA Agentic Tax Hackathon · 2026</p><h2>VAT refund <em>assistant</em></h2></div>
+      <div><p>Our team took second place with an AI assistant for VAT refunds. I built the role-specific dashboards and copilot panel in Next.js so users could ask questions without leaving their application.</p></div>
+    </div>
+  </section>
+  <section class="wrap block split" id="experience">
+    <h2>Experience</h2>
+    <div class="roles">
+      <article><p class="tech">Oct to Nov 2026 · Remote</p><h3>NetworkWalks</h3><p><strong>Cybersecurity Intern</strong></p><p>I documented security issues in an isolated network lab and recommended fixes.</p></article>
+      <article><p class="tech">Jul to Aug 2026 · Addis Ababa</p><h3>Menged Solution</h3><p><strong>Frontend Developer Intern</strong></p><p>I built React and TypeScript screens for tracking stock, reviewing transactions and managing assets.</p></article>
+      <article><p class="tech">Jun to Oct 2025 · Remote</p><h3>Kuraz</h3><p><strong>Frontend Developer Intern</strong></p><p>I built interactive learning features for Gamify in React and tested them with a remote team.</p></article>
+    </div>
+  </section>
+  <section class="wrap block split" id="about">
+    <h2>About <em>me</em></h2>
+    <div><p>I’m Beamlak, a Computer Engineering student at the University of Dubai. I received the Dean’s Award for Academic Achievement in May 2025 and October 2026.</p>
+    <p>I work on both the interface and the software behind it. In CondenseAI, for example, a change to a tank setting in React starts a Python simulation. The dashboard then shows how that choice affects water recovery and cost.</p></div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in <em>touch</em></h2>
+    <p>I’m open to software engineering and applied AI opportunities.</p>
+    <div class="links"><a href="mailto:beamlakfisehabf@gmail.com">beamlakfisehabf@gmail.com</a><button type="button" id="copy" hidden>Copy email</button></div>
+    <div class="bottom"><span>© 2026 Beamlak Fiseha</span><a href="https://github.com/Beam-bf">GitHub</a><a href="https://www.linkedin.com/in/beamlak-fiseha">LinkedIn</a><a href="#main">Back to top</a></div>
+  </div>
+</footer>
 </body>
 </html>
